@@ -8,7 +8,7 @@ Classifies airline tweets as **Negative / Neutral / Positive**.
 - **Features:** TF-IDF (unigrams + bigrams)
 - **Models compared:** Multinomial Naive Bayes, Logistic Regression, Linear SVM
 - **Metrics:** Accuracy, Precision, Recall, F1 (macro), Confusion Matrix
-- **Deployed app:** `<paste your Streamlit link here>`
+- **Deployed app:** `<https://airline-sentiment-nj3zqgfegms73ce8fiyzcw.streamlit.app/>`
 
 ## Project structure
 ```
