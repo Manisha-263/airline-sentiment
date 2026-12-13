@@ -13,9 +13,9 @@ import streamlit as st
 from preprocess import clean_text
 
 BASE_DIR = Path(__file__).parent
-MODEL_PATH = BASE_DIR / "model" / "sentiment_model.joblib"
-VECTORIZER_PATH = BASE_DIR / "model" / "tfidf_vectorizer.joblib"
-METRICS_PATH = BASE_DIR / "model" / "metrics.json"
+MODEL_PATH = BASE_DIR / "sentiment_model.joblib"
+VECTORIZER_PATH = BASE_DIR / "tfidf_vectorizer.joblib"
+METRICS_PATH = BASE_DIR / "metrics.json"
 
 EMOJI = {"negative": "😡", "neutral": "😐", "positive": "😊"}
 
