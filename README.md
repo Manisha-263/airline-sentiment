@@ -9,6 +9,7 @@ Classifies airline tweets as **Negative / Neutral / Positive**.
 - **Models compared:** Multinomial Naive Bayes, Logistic Regression, Linear SVM
 - **Metrics:** Accuracy, Precision, Recall, F1 (macro), Confusion Matrix
 - **Deployed app:** `<https://airline-sentiment-nj3zqgfegms73ce8fiyzcw.streamlit.app/>`
+- **GitHub repository:** https://github.com/Manisha-263/airline-sentiment
 
 ## Project structure
 ```
